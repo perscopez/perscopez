@@ -2,7 +2,9 @@
 
 Berlin · Informatik Vorbereitungsstudium, University of Bremen · looking for a part-time student role (Werkstudent / Minijob)
 
-I build full-stack web apps with **TypeScript, Next.js and Supabase**, working with AI coding tools (Claude Code, Codex). I decide what to build, review the result, write tests for it and ship it. English: fluent. German: B1, in B2 course.
+I build full-stack web apps with **TypeScript, Next.js and Supabase**, working with AI coding tools (Claude Code, Codex). I decide what the app should do, check the results as a user, report bugs with concrete examples and approve releases. I use these apps myself every day.
+
+Languages: Turkish (native) · English (fluent, IELTS Academic 7.0) · German (A2 telc, currently in a B1 intensive course; B2.1 from Jan 2027)
 
 ## Projects
 
