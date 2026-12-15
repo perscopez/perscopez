@@ -3,7 +3,7 @@
 **Berlin, Germany** · Universität Bremen — Vorbereitungsstudium Informatik (WS 2026/27)  
 Open to **part-time and student jobs**, up to 20 hours per week.
 
-I build practical web apps with AI coding tools, including Claude Code and Codex. I define what the projects should do, guide the development, and review and test the results; the AI tools write much of the code.
+I build practical web apps with AI coding tools, including Claude Code and Codex. I define what the projects should do, test the results and report bugs; the AI tools write most of the code.
 
 *Ich suche eine Teilzeitstelle (bis zu 20 Std./Woche) in Berlin und lerne zurzeit Deutsch.*
 
