@@ -1,23 +1,34 @@
-# Hi, I'm Mehmet Efe
+# Hi, I'm Mehmet Efe 👋
 
-Berlin · Informatik Vorbereitungsstudium, University of Bremen · looking for a part-time student role (Werkstudent / Minijob)
+**Berlin, Germany** · Universität Bremen — Vorbereitungsstudium Informatik (WS 2026/27)  
+Open to **part-time and student jobs**, up to 20 hours per week.
 
-I build full-stack web apps with **TypeScript, Next.js and Supabase**, working with AI coding tools (Claude Code, Codex). I decide what the app should do, check the results as a user, report bugs with concrete examples and approve releases. I use these apps myself every day.
+I build practical web apps with AI coding tools, including Claude Code and Codex. I define what the projects should do, guide the development, and review and test the results; the AI tools write much of the code.
 
-Languages: Turkish (native) · English (fluent, IELTS Academic 7.0) · German (A2 telc, currently in a B1 intensive course; B2.1 from Jan 2027)
+*Ich suche eine Teilzeitstelle (bis zu 20 Std./Woche) in Berlin und lerne zurzeit Deutsch.*
 
-## Projects
+## Selected projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**wortgarten-showcase**](https://github.com/perscopez/wortgarten-showcase) · [live](https://wortgarten-beta.vercel.app) | Offline-first German vocabulary and grammar trainer (PWA) for Turkish speakers, spaced repetition, Supabase sync, Web Push | Next.js 16, IndexedDB, Supabase RLS |
-| [**pdf-reader-showcase**](https://github.com/perscopez/pdf-reader-showcase) | Self-hosted PDF/EPUB reader with full-text search across books, OCR, annotations and optional per-book encryption | Next.js 16, SQLite, Docker |
-| [**gelir-gider-paneli-showcase**](https://github.com/perscopez/gelir-gider-paneli-showcase) | Personal finance dashboard with a Telegram receipt bot (Gemini OCR) and validated PDF statement import | Next.js 16, Supabase, Vitest |
-| [**ipad-ajanda-showcase**](https://github.com/perscopez/ipad-ajanda-showcase) | Apple Pencil notebook and planner PWA, canvas ink engine, local-first sync | Next.js 16, Canvas, Supabase |
-| [**perskop-showcase**](https://github.com/perscopez/perskop-showcase) | Self-hosted AI assistant prototype: provider router, approval gates, sandboxed execution | Fastify, SQLite, Electron |
+These are public showcase copies of personal projects.
 
-The showcase repos are cleaned public copies of private projects I use myself.
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| [**Wortgarten**](https://github.com/perscopez/wortgarten-showcase) · [Live demo](https://wortgarten-beta.vercel.app) | An offline-first German vocabulary and grammar trainer for Turkish speakers. | Next.js · IndexedDB · Supabase |
+| [**PDF Reader**](https://github.com/perscopez/pdf-reader-showcase) | A self-hosted reading library with annotations, OCR and optional encryption. | Next.js · SQLite · Docker |
+| [**Gelir Gider Paneli**](https://github.com/perscopez/gelir-gider-paneli-showcase) | A personal finance dashboard with receipt capture and bank statement import. | Next.js · Supabase · Vitest |
+| [**iPad Ajanda**](https://github.com/perscopez/ipad-ajanda-showcase) | An Apple Pencil notebook and planner with local storage and optional sync. | Next.js · Canvas · Supabase |
+| [**perskop**](https://github.com/perscopez/perskop-showcase) | A self-hosted AI assistant prototype with shared memory and approval gates. | TypeScript · Fastify · SQLite · Electron |
 
-## Tools
+## Technologies used in these projects
 
-TypeScript · React · Next.js · Node.js · SQLite · PostgreSQL / Supabase · Docker · Vitest · GitHub Actions · Claude Code · Codex
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-087EA4?style=flat&logo=react&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-333333?style=flat&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3C873A?style=flat&logo=nodedotjs&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-256D4A?style=flat&logo=supabase&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-176B91?style=flat&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-1769AA?style=flat&logo=docker&logoColor=white)
+
+## Contact
+
+LinkedIn: [linkedin.com/in/mehmet-efe-552118282](https://www.linkedin.com/in/mehmet-efe-552118282/)
