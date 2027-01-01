@@ -13,7 +13,7 @@ Public repositories and showcase copies of personal projects.
 
 | Project | What it does | Stack |
 | :--- | :--- | :--- |
-| [**Wortgarten**](https://github.com/perscopez/wortgarten-showcase) · [Live demo](https://wortgarten-beta.vercel.app) | Offline-first German vocabulary and grammar trainer for Turkish speakers. | Next.js · IndexedDB · Supabase |
+| [**Wortgarten**](https://github.com/perscopez/wortgarten-showcase) · [Live demo](https://wortgarten-beta.vercel.app) | Offline-first German & Spanish vocabulary trainer (PWA) with spaced repetition and optional sync. | Next.js · IndexedDB · Supabase |
 | [**Replik**](https://github.com/perscopez/replik) | Offline-first Safari (macOS, iOS, iPadOS) & Chrome extension to learn German from videos, local movies and web pages, with Wortgarten sync. | JavaScript · Swift · WebExtensions |
 | [**PDF Reader**](https://github.com/perscopez/pdf-reader-showcase) | Self-hosted reading library with annotations, OCR and optional encryption. | Next.js · SQLite · Docker |
 | [**Gelir Gider Paneli**](https://github.com/perscopez/gelir-gider-paneli-showcase) | Personal finance dashboard with receipt capture and bank statement import. | Next.js · Supabase · Vitest |
